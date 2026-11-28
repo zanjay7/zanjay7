@@ -9,6 +9,13 @@
 <br>
 
 <div align="center">
+  <a href="https://portfolioo-portfolio.vercel.app/"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20View%20My%20Portfolio-6d5dfc?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0d1117" height="42" /></a>
+  <a href="https://portfolioo-portfolio.vercel.app/Sanjay_Krishnan_Resume.pdf"><img src="https://img.shields.io/badge/%F0%9F%93%84%20Download%20Resume-1f6feb?style=for-the-badge&logoColor=white&labelColor=0d1117" height="42" /></a>
+</div>
+
+<br>
+
+<div align="center">
   <a href="https://linkedin.com/in/zanjay"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:sanjaykrnmm435@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://instagram.com/1zanjay"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
@@ -29,6 +36,7 @@ I'm a **Python Full Stack Developer** with an **Electronics & Communication Engi
 - 🔭 Building REST APIs and full-stack apps with **Django, DRF and React**
 - ⚙️ Background jobs and deployment with **Celery, Redis, Docker and AWS**
 - 🔌 Exploring **Embedded Systems and IoT**
+- 🌐 Portfolio and projects: [portfolioo-portfolio.vercel.app](https://portfolioo-portfolio.vercel.app/)
 - 🎯 Looking for a **Full-Stack / Backend Developer** role
 
 </td>
@@ -55,12 +63,28 @@ class Sanjay:
 | | Role | Where | When |
 |---|---|---|---|
 | 💼 | **Python Full Stack Developer Intern** | Softroniics | Oct 2024 – Present |
+| 🔧 | **Intern, Prominent** | Hardware design, testing and QC | Jul – Aug 2023 |
+| 📡 | **Intern, BSNL** | Telecommunications and network management | May – Jun 2023 |
 | 🎓 | **B.Tech, Electronics & Communication Engineering** | M Dasan Institute of Technology | 2024 |
+
+## Projects
+
+| Project | What it does | Built with |
+|---|---|---|
+| **Skill Connect** (2025) | Skill-sharing platform where people teach and learn from each other, with secure sign-in and personal profiles | `Django` `DRF` `React` |
+| **Crime Line** (2024) | Online crime reporting and tracking system with role-based access and an admin dashboard | `Django` `SQL` `RBAC` |
+| **Fragranzia** (2024) | Perfume e-commerce store with cart and checkout, built from reusable components | `React` `CSS` |
+| **Sewer Patrol Robot** (2024) | Sensor-based robot that inspects sewers so people don't have to enter hazardous spaces | `Embedded` `Sensors` |
+| **IoT Smart Fan** (2023) | Fan that adjusts its speed to room temperature to save energy | `IoT` `Sensors` |
+
+<div align="center">
+  <a href="https://portfolioo-portfolio.vercel.app/#projects"><img src="https://img.shields.io/badge/See%20all%20projects%20in%20my%20portfolio-6d5dfc?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+</div>
 
 ## Tech Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,django,postgres,mysql,sqlite,redis,react,js,html,css,tailwind,bootstrap,docker,aws,git,github,vscode,c&theme=dark&perline=9" alt="Tech stack icons" />
+  <img src="https://skillicons.dev/icons?i=python,django,postgres,mysql,sqlite,redis,react,js,html,css,tailwind,bootstrap,docker,aws,vercel,git,github,postman,vscode,c&theme=dark&perline=10" alt="Tech stack icons" />
   <br><br>
   <img src="https://img.shields.io/badge/DRF-A30000?style=flat-square&logo=django&logoColor=white" />
   <img src="https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white" />
@@ -96,6 +120,8 @@ class Sanjay:
   I'm actively looking for a <b>Full-Stack / Backend Developer</b> role. If you're hiring, let's talk.
   <br><br>
   <a href="https://linkedin.com/in/zanjay"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://portfolioo-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-6d5dfc?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <a href="https://portfolioo-portfolio.vercel.app/Sanjay_Krishnan_Resume.pdf"><img src="https://img.shields.io/badge/Resume-1f6feb?style=for-the-badge&logoColor=white" /></a>
   <a href="mailto:sanjaykrnmm435@gmail.com"><img src="https://img.shields.io/badge/Send%20an%20Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </div>
 
