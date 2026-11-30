@@ -49,8 +49,6 @@
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zanjay7&layout=compact&bg_color=1f1e1d&title_color=d97757&text_color=ece9e4&border_color=3a3835&border_radius=12" />
   <br><br>
   <img src="https://streak-stats.demolab.com/?user=zanjay7&background=1F1E1D&ring=D97757&fire=E8A27C&currStreakLabel=D97757&currStreakNum=ECE9E4&sideLabels=C2C0B6&sideNums=ECE9E4&dates=8C8780&stroke=3A3835&border=3A3835&border_radius=12" width="97%" />
-  <br><br>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=zanjay7&bg_color=1f1e1d&color=d97757&line=e8a27c&point_color=faf9f5&area=true&area_color=d97757&hide_border=true&custom_title=Contribution%20Graph&title_color=d97757" width="97%" />
 </div>
 
 <br>
