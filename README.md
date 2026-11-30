@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/zanjay7/zanjay7/main/assets/claude-terminal.svg" alt="Claude Code style intro" width="100%" />
+  <img src="https://raw.githubusercontent.com/zanjay7/zanjay7/main/assets/claude-terminal.svg?v=2" alt="Claude Code style intro" width="100%" />
 </div>
 
 <br>
@@ -20,11 +20,11 @@
 
 <br>
 
-<img src="https://raw.githubusercontent.com/zanjay7/zanjay7/main/assets/cc-about.svg" alt="About Sanjay" width="100%" />
+<img src="https://raw.githubusercontent.com/zanjay7/zanjay7/main/assets/cc-about.svg?v=2" alt="About Sanjay" width="100%" />
 
-<img src="https://raw.githubusercontent.com/zanjay7/zanjay7/main/assets/cc-experience.svg" alt="Experience" width="100%" />
+<img src="https://raw.githubusercontent.com/zanjay7/zanjay7/main/assets/cc-experience.svg?v=2" alt="Experience" width="100%" />
 
-<img src="https://raw.githubusercontent.com/zanjay7/zanjay7/main/assets/cc-projects.svg" alt="Projects" width="100%" />
+<img src="https://raw.githubusercontent.com/zanjay7/zanjay7/main/assets/cc-projects.svg?v=2" alt="Projects" width="100%" />
 
 <div align="center">
   <a href="https://portfolioo-portfolio.vercel.app/#projects"><img src="https://img.shields.io/badge/See%20all%20projects%20in%20my%20portfolio-d97757?style=for-the-badge&logo=vercel&logoColor=white&labelColor=1f1e1d" /></a>
@@ -32,9 +32,9 @@
 
 <br>
 
-<img src="https://raw.githubusercontent.com/zanjay7/zanjay7/main/assets/cc-stack.svg" alt="Tech stack" width="100%" />
+<img src="https://raw.githubusercontent.com/zanjay7/zanjay7/main/assets/cc-stack.svg?v=2" alt="Tech stack" width="100%" />
 
-<img src="https://raw.githubusercontent.com/zanjay7/zanjay7/main/assets/cc-contrib.svg" alt="Contributions" width="100%" />
+<img src="https://raw.githubusercontent.com/zanjay7/zanjay7/main/assets/cc-contrib.svg?v=2" alt="Contributions" width="100%" />
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/zanjay7/zanjay7/main/profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph" width="100%" />
@@ -42,7 +42,7 @@
 
 <br>
 
-<img src="https://raw.githubusercontent.com/zanjay7/zanjay7/main/assets/cc-stats.svg" alt="GitHub stats" width="100%" />
+<img src="https://raw.githubusercontent.com/zanjay7/zanjay7/main/assets/cc-stats.svg?v=2" alt="GitHub stats" width="100%" />
 
 <div align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=zanjay7&show_icons=true&bg_color=1f1e1d&title_color=d97757&icon_color=e8a27c&text_color=ece9e4&border_color=3a3835&border_radius=12&count_private=true" />
@@ -55,9 +55,9 @@
 
 <br>
 
-<img src="https://raw.githubusercontent.com/zanjay7/zanjay7/main/assets/cc-now.svg" alt="Currently" width="100%" />
+<img src="https://raw.githubusercontent.com/zanjay7/zanjay7/main/assets/cc-now.svg?v=2" alt="Currently" width="100%" />
 
-<img src="https://raw.githubusercontent.com/zanjay7/zanjay7/main/assets/cc-contact.svg" alt="Contact" width="100%" />
+<img src="https://raw.githubusercontent.com/zanjay7/zanjay7/main/assets/cc-contact.svg?v=2" alt="Contact" width="100%" />
 
 <div align="center">
   <a href="https://linkedin.com/in/zanjay"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
