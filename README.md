@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/zanjay7/zanjay7/main/assets/hero.svg" alt="Sanjay Krishnan M M, Python Full Stack Developer" width="100%" />
+  <img src="https://raw.githubusercontent.com/zanjay7/zanjay7/main/assets/claude-terminal.svg" alt="Claude Code style intro" width="100%" />
 </div>
 
 <div align="center">
